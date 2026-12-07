@@ -1,0 +1,1106 @@
+{
+ "facts": {
+  "crashes": 877922,
+  "vehicles": 1792374,
+  "people": 1927665,
+  "ksi_crashes": 16023,
+  "ksi_people": 18862,
+  "fatal_crashes": 984,
+  "total_2025": 109120,
+  "total_2018": 118952,
+  "ksi_cr_2025": 1573,
+  "ksi_cr_2018": 2255,
+  "ksi_pp_2025": 1803,
+  "ksi_pp_2018": 2630,
+  "fatalities_2025": 93,
+  "fatalities_2018": 127,
+  "total_change": -8.265518864752163,
+  "ksi_cr_change": -30.243902439024396,
+  "ksi_pp_change": -31.444866920152094,
+  "ksi_drivers_2025": 848,
+  "ksi_passengers_2025": 357,
+  "ksi_pedestrians_2025": 404,
+  "ksi_cyclists_2025": 182,
+  "occ_ksi_y1": 1205,
+  "vru_ksi_y1": 586,
+  "occ_share_y1": 66.83305601774819,
+  "vru_share_y1": 32.50138657792568,
+  "dark_fatal_y1": 67.06,
+  "rate_driver": 0.62,
+  "rate_passenger": 1.03,
+  "rate_pedestrian": 17.1,
+  "rate_cyclist": 8.95,
+  "occ_rate": 0.7034710652652744,
+  "vru_rate": 13.919082125603865,
+  "vru_multiplier": 19.786289462175773,
+  "rr_ksi_dark": 1.6905171068678282,
+  "rr_fatal_dark": 3.793744451360524,
+  "rr_ksi_speed35": 1.6069210096481163,
+  "rr_fatal_speed35": 1.7793515619675746,
+  "rr_ksi_vru": 11.185431204794131,
+  "rr_fatal_vru": 11.445777678033098,
+  "rr_ksi_left": 1.7678013679973366,
+  "rr_fatal_left": 0.8103523958931488,
+  "rr_ksi_heavy": 0.6899417340064743,
+  "rr_fatal_heavy": 0.7870584231980506,
+  "rr_ksi_unres": 2.214452473304707,
+  "rr_fatal_unres": 3.542940180039003,
+  "veh_Motorcycle / moped": 167.14,
+  "veh_Passenger car": 17.24,
+  "veh_Pickup truck": 15.95,
+  "veh_Van / minivan": 15.82,
+  "veh_SUV": 14.91,
+  "veh_Other / unknown": 11.79,
+  "veh_Bus": 11.26,
+  "veh_Commercial truck": 10.64,
+  "moto_vs_car": 9.694895591647333,
+  "car_fatal_share": 69.3,
+  "left_share": 19.4,
+  "straight_share": 87.6,
+  "belted_rate": 0.31,
+  "unres_rate": 2.25,
+  "unres_mult": 7.258064516129032,
+  "restraint_unknown": 51.02596379300655,
+  "eve_share": 34.4941646383324,
+  "night_share": 22.580041190788243,
+  "eve_y1": 542,
+  "night_y1": 362,
+  "fatal_peak_hour": 3,
+  "fatal_peak_idx": 4.26,
+  "corr_ksi_share": 21.506584285090184,
+  "corr_crash_share": 18.79027977428519,
+  "corr_ksi_count": 3446,
+  "top8_share": 17.194033576733446,
+  "milwaukee_cyc": 26.923076923076923,
+  "big4_occ_min": 67.16738197424893,
+  "big4_occ_max": 78.89546351084813,
+  "auc_base": 0.663,
+  "auc_tri": 0.826,
+  "auc_gain": 16.3,
+  "n_test": 219481,
+  "driver_1": "Motor vehicle units",
+  "driver_2": "Intersection-related",
+  "driver_3": "Hit-and-run",
+  "driver_4": "Posted speed limit (mph)",
+  "driver_5": "Darkness / dusk / dawn",
+  "cap_corridors": 12,
+  "cap_capex": 34.699999999999996,
+  "cap_base": 431,
+  "cap_saved_yr": 128.0,
+  "cap_saved_5yr": 640.0,
+  "cap_pct": 29.698375870069604,
+  "cap_pct_city": 6.390813206016351,
+  "cap_pv": 923.2572448880186,
+  "cap_bcr": 26.606837028473166,
+  "cap_val": 1574980.0,
+  "cap_bcr_half": 13.303418514236583,
+  "cap15_n": 4,
+  "cap15_saved": 62.0,
+  "cap15_bcr": 33.12612799945437,
+  "dq_gps": 99.2,
+  "dq_cause": 55.1
+ },
+ "display": {
+  "crashes": "877,922",
+  "vehicles": "1.79M",
+  "people": "1.93M",
+  "ksi_crashes": "16,023",
+  "ksi_people": "18,862",
+  "fatal_crashes": "984",
+  "total_2025": "109,120",
+  "total_2018": "118,952",
+  "ksi_cr_2025": "1,573",
+  "ksi_cr_2018": "2,255",
+  "ksi_pp_2025": "1,803",
+  "ksi_pp_2018": "2,630",
+  "fatalities_2025": "93",
+  "fatalities_2018": "127",
+  "total_change": "-8.3%",
+  "ksi_cr_change": "-30.2%",
+  "ksi_pp_change": "-31.4%",
+  "ksi_drivers_2025": "848",
+  "ksi_passengers_2025": "357",
+  "ksi_pedestrians_2025": "404",
+  "ksi_cyclists_2025": "182",
+  "occ_ksi_y1": "1,205",
+  "vru_ksi_y1": "586",
+  "occ_share_y1": "66.8%",
+  "vru_share_y1": "32.5%",
+  "dark_fatal_y1": "67%",
+  "rate_driver": "0.6%",
+  "rate_passenger": "1.0%",
+  "rate_pedestrian": "17.1%",
+  "rate_cyclist": "9.0%",
+  "occ_rate": "0.70%",
+  "vru_rate": "13.9%",
+  "vru_multiplier": "20\u00d7",
+  "rr_ksi_dark": "1.7\u00d7",
+  "rr_fatal_dark": "3.8\u00d7",
+  "rr_ksi_speed35": "1.6\u00d7",
+  "rr_fatal_speed35": "1.8\u00d7",
+  "rr_ksi_vru": "11.2\u00d7",
+  "rr_fatal_vru": "11.4\u00d7",
+  "rr_ksi_left": "1.8\u00d7",
+  "rr_fatal_left": "0.8\u00d7",
+  "rr_ksi_heavy": "0.7\u00d7",
+  "rr_fatal_heavy": "0.8\u00d7",
+  "rr_ksi_unres": "2.2\u00d7",
+  "rr_fatal_unres": "3.5\u00d7",
+  "veh_Motorcycle / moped": "167.1",
+  "veh_Passenger car": "17.2",
+  "veh_Pickup truck": "15.9",
+  "veh_Van / minivan": "15.8",
+  "veh_SUV": "14.9",
+  "veh_Other / unknown": "11.8",
+  "veh_Bus": "11.3",
+  "veh_Commercial truck": "10.6",
+  "moto_vs_car": "9.7\u00d7",
+  "car_fatal_share": "69%",
+  "left_share": "19%",
+  "straight_share": "88%",
+  "belted_rate": "0.31%",
+  "unres_rate": "2.25%",
+  "unres_mult": "7.3\u00d7",
+  "restraint_unknown": "51%",
+  "eve_share": "34.5%",
+  "night_share": "22.6%",
+  "eve_y1": "542",
+  "night_y1": "362",
+  "fatal_peak_hour": "3:00",
+  "fatal_peak_idx": "4.3\u00d7",
+  "corr_ksi_share": "21.5%",
+  "corr_crash_share": "18.8%",
+  "corr_ksi_count": "3,446",
+  "top8_share": "17.2%",
+  "milwaukee_cyc": "27%",
+  "big4_occ_min": "67%",
+  "big4_occ_max": "79%",
+  "auc_base": "0.663",
+  "auc_tri": "0.826",
+  "auc_gain": "+16.3 pts",
+  "n_test": "219,481",
+  "driver_1": "Motor vehicle units",
+  "driver_2": "Intersection-related",
+  "driver_3": "Hit-and-run",
+  "driver_4": "Posted speed limit (mph)",
+  "driver_5": "Darkness / dusk / dawn",
+  "cap_corridors": "12",
+  "cap_capex": "$34.7M",
+  "cap_base": "431",
+  "cap_saved_yr": "128",
+  "cap_saved_5yr": "640",
+  "cap_pct": "29.7%",
+  "cap_pct_city": "6.4%",
+  "cap_pv": "$923M",
+  "cap_bcr": "26.6\u00d7",
+  "cap_val": "$1.57M",
+  "cap_bcr_half": "13.3\u00d7",
+  "cap15_n": "4",
+  "cap15_saved": "62",
+  "cap15_bcr": "33.1\u00d7",
+  "dq_gps": "99.2%",
+  "dq_cause": "55.1%"
+ },
+ "data": {
+  "portfolio_order": [
+   "Cicero Ave",
+   "Pulaski Rd",
+   "Halsted St",
+   "Ashland Ave",
+   "Western Ave",
+   "Milwaukee Ave",
+   "Kedzie Ave",
+   "Roosevelt Rd",
+   "Archer Ave",
+   "Belmont Ave",
+   "North Ave",
+   "79th St"
+  ],
+  "corridors": [
+   {
+    "Corridor_Name": "Pulaski Rd (Devon to 115th)",
+    "Corridor_Type": "West Side Arterial",
+    "Annual_Crashes": 2636,
+    "Severe_Injury_Crashes": 60,
+    "VRU_Crashes": 98,
+    "Darkness_Severe_Pct": 44.89,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "High-Vis Lighting + Road Diet",
+    "Est_CapEx_Millions": 3.6,
+    "Projected_Annual_SII_Reduction": 18,
+    "Benefit_Cost_Ratio": 37.6,
+    "SII_Target_Benchmark": 41,
+    "SLA_Critical_Threshold": 51,
+    "Crash_Reduction_Factor": 0.3,
+    "Fatal_Share_Pct": 6.47
+   },
+   {
+    "Corridor_Name": "Western Ave (Howard to 119th)",
+    "Corridor_Type": "North-South Arterial",
+    "Annual_Crashes": 3029,
+    "Severe_Injury_Crashes": 55,
+    "VRU_Crashes": 102,
+    "Darkness_Severe_Pct": 43.86,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "Protected Bike Lane + Signal Retiming",
+    "Est_CapEx_Millions": 4.2,
+    "Projected_Annual_SII_Reduction": 16,
+    "Benefit_Cost_Ratio": 30.0,
+    "SII_Target_Benchmark": 37,
+    "SLA_Critical_Threshold": 47,
+    "Crash_Reduction_Factor": 0.3,
+    "Fatal_Share_Pct": 6.59
+   },
+   {
+    "Corridor_Name": "Cicero Ave (Montrose to 87th)",
+    "Corridor_Type": "Commercial Corridor",
+    "Annual_Crashes": 2468,
+    "Severe_Injury_Crashes": 51,
+    "VRU_Crashes": 67,
+    "Darkness_Severe_Pct": 47.93,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "Automated Speed Cam + LED Lighting",
+    "Est_CapEx_Millions": 2.8,
+    "Projected_Annual_SII_Reduction": 15,
+    "Benefit_Cost_Ratio": 47.5,
+    "SII_Target_Benchmark": 35,
+    "SLA_Critical_Threshold": 44,
+    "Crash_Reduction_Factor": 0.3,
+    "Fatal_Share_Pct": 8.03
+   },
+   {
+    "Corridor_Name": "Ashland Ave (Irving Park to 95th)",
+    "Corridor_Type": "Central Arterial",
+    "Annual_Crashes": 2403,
+    "Severe_Injury_Crashes": 49,
+    "VRU_Crashes": 102,
+    "Darkness_Severe_Pct": 45.04,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "LPI Signals + Protected Bike Lane",
+    "Est_CapEx_Millions": 3.9,
+    "Projected_Annual_SII_Reduction": 15,
+    "Benefit_Cost_Ratio": 31.6,
+    "SII_Target_Benchmark": 33,
+    "SLA_Critical_Threshold": 42,
+    "Crash_Reduction_Factor": 0.3,
+    "Fatal_Share_Pct": 7.63
+   },
+   {
+    "Corridor_Name": "Halsted St (Grace to 127th)",
+    "Corridor_Type": "Commercial/Transit",
+    "Annual_Crashes": 2121,
+    "Severe_Injury_Crashes": 49,
+    "VRU_Crashes": 141,
+    "Darkness_Severe_Pct": 40.66,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "LPI Signals + Bus/Bike Priority",
+    "Est_CapEx_Millions": 3.2,
+    "Projected_Annual_SII_Reduction": 14,
+    "Benefit_Cost_Ratio": 38.7,
+    "SII_Target_Benchmark": 33,
+    "SLA_Critical_Threshold": 42,
+    "Crash_Reduction_Factor": 0.29,
+    "Fatal_Share_Pct": 8.18
+   },
+   {
+    "Corridor_Name": "Kedzie Ave (Bryn Mawr to 115th)",
+    "Corridor_Type": "Neighborhood Arterial",
+    "Annual_Crashes": 1938,
+    "Severe_Injury_Crashes": 33,
+    "VRU_Crashes": 85,
+    "Darkness_Severe_Pct": 39.46,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "Protected Bike Lane + Curb Extensions",
+    "Est_CapEx_Millions": 3.1,
+    "Projected_Annual_SII_Reduction": 10,
+    "Benefit_Cost_Ratio": 23.1,
+    "SII_Target_Benchmark": 22,
+    "SLA_Critical_Threshold": 28,
+    "Crash_Reduction_Factor": 0.3,
+    "Fatal_Share_Pct": 6.13
+   },
+   {
+    "Corridor_Name": "Archer Ave (State to Harlem)",
+    "Corridor_Type": "Southwest Diagonal",
+    "Annual_Crashes": 1102,
+    "Severe_Injury_Crashes": 24,
+    "VRU_Crashes": 48,
+    "Darkness_Severe_Pct": 37.77,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "High-Vis Lighting + Median Refuge",
+    "Est_CapEx_Millions": 2.4,
+    "Projected_Annual_SII_Reduction": 7,
+    "Benefit_Cost_Ratio": 26.4,
+    "SII_Target_Benchmark": 16,
+    "SLA_Critical_Threshold": 20,
+    "Crash_Reduction_Factor": 0.3,
+    "Fatal_Share_Pct": 8.51
+   },
+   {
+    "Corridor_Name": "Milwaukee Ave (Division to Elston)",
+    "Corridor_Type": "High-VRU Diagonal",
+    "Annual_Crashes": 869,
+    "Severe_Injury_Crashes": 24,
+    "VRU_Crashes": 110,
+    "Darkness_Severe_Pct": 33.85,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "Concrete-Protected Bikeway",
+    "Est_CapEx_Millions": 2.7,
+    "Projected_Annual_SII_Reduction": 9,
+    "Benefit_Cost_Ratio": 16.6,
+    "SII_Target_Benchmark": 16,
+    "SLA_Critical_Threshold": 20,
+    "Crash_Reduction_Factor": 0.36,
+    "Fatal_Share_Pct": 3.12
+   },
+   {
+    "Corridor_Name": "North Ave (Lake Shore to Austin)",
+    "Corridor_Type": "East-West Arterial",
+    "Annual_Crashes": 1253,
+    "Severe_Injury_Crashes": 23,
+    "VRU_Crashes": 62,
+    "Darkness_Severe_Pct": 38.67,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "Signal Coordination + Crosswalks",
+    "Est_CapEx_Millions": 2.2,
+    "Projected_Annual_SII_Reduction": 6,
+    "Benefit_Cost_Ratio": 24.5,
+    "SII_Target_Benchmark": 15,
+    "SLA_Critical_Threshold": 19,
+    "Crash_Reduction_Factor": 0.27,
+    "Fatal_Share_Pct": 8.29
+   },
+   {
+    "Corridor_Name": "Roosevelt Rd (Michigan to Austin)",
+    "Corridor_Type": "Near West Arterial",
+    "Annual_Crashes": 926,
+    "Severe_Injury_Crashes": 23,
+    "VRU_Crashes": 50,
+    "Darkness_Severe_Pct": 40.11,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "LPI Signals + Turn Calming",
+    "Est_CapEx_Millions": 2.0,
+    "Projected_Annual_SII_Reduction": 6,
+    "Benefit_Cost_Ratio": 22.8,
+    "SII_Target_Benchmark": 16,
+    "SLA_Critical_Threshold": 20,
+    "Crash_Reduction_Factor": 0.26,
+    "Fatal_Share_Pct": 6.42
+   },
+   {
+    "Corridor_Name": "79th St (South Shore to Cicero)",
+    "Corridor_Type": "South Side Arterial",
+    "Annual_Crashes": 835,
+    "Severe_Injury_Crashes": 21,
+    "VRU_Crashes": 32,
+    "Darkness_Severe_Pct": 52.38,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "LED Lighting + Speed Enforcement",
+    "Est_CapEx_Millions": 2.5,
+    "Projected_Annual_SII_Reduction": 6,
+    "Benefit_Cost_Ratio": 19.5,
+    "SII_Target_Benchmark": 14,
+    "SLA_Critical_Threshold": 18,
+    "Crash_Reduction_Factor": 0.29,
+    "Fatal_Share_Pct": 7.14
+   },
+   {
+    "Corridor_Name": "Belmont Ave (Lake Shore to Harlem)",
+    "Corridor_Type": "North Side Corridor",
+    "Annual_Crashes": 1042,
+    "Severe_Injury_Crashes": 19,
+    "VRU_Crashes": 57,
+    "Darkness_Severe_Pct": 45.16,
+    "Posted_Speed_MPH": 30,
+    "Recommended_Intervention": "Protected Bike Lane + Daylight Curb",
+    "Est_CapEx_Millions": 2.1,
+    "Projected_Annual_SII_Reduction": 6,
+    "Benefit_Cost_Ratio": 15.8,
+    "SII_Target_Benchmark": 13,
+    "SLA_Critical_Threshold": 16,
+    "Crash_Reduction_Factor": 0.3,
+    "Fatal_Share_Pct": 3.87
+   }
+  ],
+  "corridor_users": [
+   {
+    "Corridor_Name": "79th St (South Shore to Cicero)",
+    "Driver": 97,
+    "Passenger": 52,
+    "Pedestrian": 53,
+    "Cyclist": 3
+   },
+   {
+    "Corridor_Name": "Archer Ave (State to Harlem)",
+    "Driver": 108,
+    "Passenger": 50,
+    "Pedestrian": 54,
+    "Cyclist": 11
+   },
+   {
+    "Corridor_Name": "Ashland Ave (Irving Park to 95th)",
+    "Driver": 219,
+    "Passenger": 94,
+    "Pedestrian": 131,
+    "Cyclist": 22
+   },
+   {
+    "Corridor_Name": "Belmont Ave (Lake Shore to Harlem)",
+    "Driver": 81,
+    "Passenger": 29,
+    "Pedestrian": 36,
+    "Cyclist": 20
+   },
+   {
+    "Corridor_Name": "Cicero Ave (Montrose to 87th)",
+    "Driver": 282,
+    "Passenger": 118,
+    "Pedestrian": 88,
+    "Cyclist": 19
+   },
+   {
+    "Corridor_Name": "Halsted St (Grace to 127th)",
+    "Driver": 229,
+    "Passenger": 113,
+    "Pedestrian": 97,
+    "Cyclist": 38
+   },
+   {
+    "Corridor_Name": "Kedzie Ave (Bryn Mawr to 115th)",
+    "Driver": 139,
+    "Passenger": 92,
+    "Pedestrian": 71,
+    "Cyclist": 22
+   },
+   {
+    "Corridor_Name": "Milwaukee Ave (Division to Elston)",
+    "Driver": 82,
+    "Passenger": 25,
+    "Pedestrian": 45,
+    "Cyclist": 56
+   },
+   {
+    "Corridor_Name": "North Ave (Lake Shore to Austin)",
+    "Driver": 91,
+    "Passenger": 39,
+    "Pedestrian": 53,
+    "Cyclist": 19
+   },
+   {
+    "Corridor_Name": "Pulaski Rd (Devon to 115th)",
+    "Driver": 280,
+    "Passenger": 128,
+    "Pedestrian": 132,
+    "Cyclist": 27
+   },
+   {
+    "Corridor_Name": "Roosevelt Rd (Michigan to Austin)",
+    "Driver": 101,
+    "Passenger": 43,
+    "Pedestrian": 53,
+    "Cyclist": 19
+   },
+   {
+    "Corridor_Name": "Western Ave (Howard to 119th)",
+    "Driver": 251,
+    "Passenger": 115,
+    "Pedestrian": 113,
+    "Cyclist": 26
+   }
+  ],
+  "annual": [
+   {
+    "Year": 2018,
+    "Total_Crashes": 118952,
+    "Injury_Crashes": 16586,
+    "Severe_Injury_Crashes": 2255,
+    "Fatal_Injuries_CPD": 127,
+    "Cyclist_Crashes": 1948,
+    "Pedestrian_Crashes": 3372,
+    "Darkness_Fatal_Share_Pct": 62.28,
+    "KSI_Persons": 2630,
+    "KSI_Drivers": 1270,
+    "KSI_Passengers": 571,
+    "KSI_Pedestrians": 607,
+    "KSI_Cyclists": 177
+   },
+   {
+    "Year": 2019,
+    "Total_Crashes": 117764,
+    "Injury_Crashes": 16315,
+    "Severe_Injury_Crashes": 2114,
+    "Fatal_Injuries_CPD": 108,
+    "Cyclist_Crashes": 1911,
+    "Pedestrian_Crashes": 3324,
+    "Darkness_Fatal_Share_Pct": 54.37,
+    "KSI_Persons": 2540,
+    "KSI_Drivers": 1179,
+    "KSI_Passengers": 571,
+    "KSI_Pedestrians": 605,
+    "KSI_Cyclists": 183
+   },
+   {
+    "Year": 2020,
+    "Total_Crashes": 92096,
+    "Injury_Crashes": 14167,
+    "Severe_Injury_Crashes": 2025,
+    "Fatal_Injuries_CPD": 146,
+    "Cyclist_Crashes": 1390,
+    "Pedestrian_Crashes": 2257,
+    "Darkness_Fatal_Share_Pct": 63.24,
+    "KSI_Persons": 2414,
+    "KSI_Drivers": 1257,
+    "KSI_Passengers": 553,
+    "KSI_Pedestrians": 451,
+    "KSI_Cyclists": 148
+   },
+   {
+    "Year": 2021,
+    "Total_Crashes": 108767,
+    "Injury_Crashes": 16331,
+    "Severe_Injury_Crashes": 2187,
+    "Fatal_Injuries_CPD": 165,
+    "Cyclist_Crashes": 1561,
+    "Pedestrian_Crashes": 2382,
+    "Darkness_Fatal_Share_Pct": 64.1,
+    "KSI_Persons": 2543,
+    "KSI_Drivers": 1300,
+    "KSI_Passengers": 542,
+    "KSI_Pedestrians": 545,
+    "KSI_Cyclists": 152
+   },
+   {
+    "Year": 2022,
+    "Total_Crashes": 108413,
+    "Injury_Crashes": 16034,
+    "Severe_Injury_Crashes": 2093,
+    "Fatal_Injuries_CPD": 150,
+    "Cyclist_Crashes": 1717,
+    "Pedestrian_Crashes": 2598,
+    "Darkness_Fatal_Share_Pct": 65.19,
+    "KSI_Persons": 2443,
+    "KSI_Drivers": 1234,
+    "KSI_Passengers": 493,
+    "KSI_Pedestrians": 517,
+    "KSI_Cyclists": 189
+   },
+   {
+    "Year": 2023,
+    "Total_Crashes": 110754,
+    "Injury_Crashes": 16769,
+    "Severe_Injury_Crashes": 2037,
+    "Fatal_Injuries_CPD": 151,
+    "Cyclist_Crashes": 1973,
+    "Pedestrian_Crashes": 2882,
+    "Darkness_Fatal_Share_Pct": 63.19,
+    "KSI_Persons": 2435,
+    "KSI_Drivers": 1195,
+    "KSI_Passengers": 521,
+    "KSI_Pedestrians": 529,
+    "KSI_Cyclists": 180
+   },
+   {
+    "Year": 2024,
+    "Total_Crashes": 112056,
+    "Injury_Crashes": 18443,
+    "Severe_Injury_Crashes": 1739,
+    "Fatal_Injuries_CPD": 123,
+    "Cyclist_Crashes": 2339,
+    "Pedestrian_Crashes": 3183,
+    "Darkness_Fatal_Share_Pct": 64.86,
+    "KSI_Persons": 2054,
+    "KSI_Drivers": 940,
+    "KSI_Passengers": 436,
+    "KSI_Pedestrians": 485,
+    "KSI_Cyclists": 178
+   },
+   {
+    "Year": 2025,
+    "Total_Crashes": 109120,
+    "Injury_Crashes": 17903,
+    "Severe_Injury_Crashes": 1573,
+    "Fatal_Injuries_CPD": 93,
+    "Cyclist_Crashes": 2521,
+    "Pedestrian_Crashes": 3042,
+    "Darkness_Fatal_Share_Pct": 67.06,
+    "KSI_Persons": 1803,
+    "KSI_Drivers": 848,
+    "KSI_Passengers": 357,
+    "KSI_Pedestrians": 404,
+    "KSI_Cyclists": 182
+   }
+  ],
+  "road_user": [
+   {
+    "Road_User": "Driver",
+    "Persons": 1494896,
+    "KSI_Persons": 9223,
+    "KSI_Rate_Pct": 0.62,
+    "Share_of_KSI_Pct": 48.9
+   },
+   {
+    "Road_User": "Passenger",
+    "Persons": 391038,
+    "KSI_Persons": 4044,
+    "KSI_Rate_Pct": 1.03,
+    "Share_of_KSI_Pct": 21.44
+   },
+   {
+    "Road_User": "Pedestrian",
+    "Persons": 24224,
+    "KSI_Persons": 4143,
+    "KSI_Rate_Pct": 17.1,
+    "Share_of_KSI_Pct": 21.96
+   },
+   {
+    "Road_User": "Cyclist",
+    "Persons": 15520,
+    "KSI_Persons": 1389,
+    "KSI_Rate_Pct": 8.95,
+    "Share_of_KSI_Pct": 7.36
+   }
+  ],
+  "protection": [
+   {
+    "Protection_Group": "Unprotected (ped / cyclist)",
+    "Persons": 39744,
+    "KSI_Persons": 5532,
+    "KSI_Rate_Pct": 13.92
+   },
+   {
+    "Protection_Group": "Belted + airbag deployed",
+    "Persons": 64921,
+    "KSI_Persons": 2416,
+    "KSI_Rate_Pct": 3.72
+   },
+   {
+    "Protection_Group": "Other",
+    "Persons": 1987,
+    "KSI_Persons": 63,
+    "KSI_Rate_Pct": 3.17
+   },
+   {
+    "Protection_Group": "Unrestrained",
+    "Persons": 63891,
+    "KSI_Persons": 1437,
+    "KSI_Rate_Pct": 2.25
+   },
+   {
+    "Protection_Group": "Occupant, restraint unknown",
+    "Persons": 962316,
+    "KSI_Persons": 6919,
+    "KSI_Rate_Pct": 0.72
+   },
+   {
+    "Protection_Group": "Belted",
+    "Persons": 794806,
+    "KSI_Persons": 2495,
+    "KSI_Rate_Pct": 0.31
+   }
+  ],
+  "vehicles": [
+   {
+    "Vehicle_Tier": "Motorcycle / moped",
+    "Units": 5283,
+    "Units_In_KSI_Crashes": 883,
+    "KSI_Crashes_Involved": 857,
+    "Fatal_Crashes_Involved": 72,
+    "KSI_per_1000_Units": 167.14,
+    "Share_of_MV_Fatal_Crashes_Pct": 7.3
+   },
+   {
+    "Vehicle_Tier": "Passenger car",
+    "Units": 1087111,
+    "Units_In_KSI_Crashes": 18747,
+    "KSI_Crashes_Involved": 12089,
+    "Fatal_Crashes_Involved": 682,
+    "KSI_per_1000_Units": 17.24,
+    "Share_of_MV_Fatal_Crashes_Pct": 69.3
+   },
+   {
+    "Vehicle_Tier": "Pickup truck",
+    "Units": 60434,
+    "Units_In_KSI_Crashes": 964,
+    "KSI_Crashes_Involved": 928,
+    "Fatal_Crashes_Involved": 69,
+    "KSI_per_1000_Units": 15.95,
+    "Share_of_MV_Fatal_Crashes_Pct": 7.0
+   },
+   {
+    "Vehicle_Tier": "Van / minivan",
+    "Units": 77869,
+    "Units_In_KSI_Crashes": 1232,
+    "KSI_Crashes_Involved": 1180,
+    "Fatal_Crashes_Involved": 67,
+    "KSI_per_1000_Units": 15.82,
+    "Share_of_MV_Fatal_Crashes_Pct": 6.8
+   },
+   {
+    "Vehicle_Tier": "SUV",
+    "Units": 254445,
+    "Units_In_KSI_Crashes": 3795,
+    "KSI_Crashes_Involved": 3077,
+    "Fatal_Crashes_Involved": 173,
+    "KSI_per_1000_Units": 14.91,
+    "Share_of_MV_Fatal_Crashes_Pct": 17.6
+   },
+   {
+    "Vehicle_Tier": "Other / unknown",
+    "Units": 181141,
+    "Units_In_KSI_Crashes": 2136,
+    "KSI_Crashes_Involved": 1953,
+    "Fatal_Crashes_Involved": 110,
+    "KSI_per_1000_Units": 11.79,
+    "Share_of_MV_Fatal_Crashes_Pct": 11.2
+   },
+   {
+    "Vehicle_Tier": "Bus",
+    "Units": 26813,
+    "Units_In_KSI_Crashes": 302,
+    "KSI_Crashes_Involved": 297,
+    "Fatal_Crashes_Involved": 23,
+    "KSI_per_1000_Units": 11.26,
+    "Share_of_MV_Fatal_Crashes_Pct": 2.3
+   },
+   {
+    "Vehicle_Tier": "Commercial truck",
+    "Units": 55525,
+    "Units_In_KSI_Crashes": 591,
+    "KSI_Crashes_Involved": 570,
+    "Fatal_Crashes_Involved": 57,
+    "KSI_per_1000_Units": 10.64,
+    "Share_of_MV_Fatal_Crashes_Pct": 5.8
+   }
+  ],
+  "maneuver": [
+   {
+    "Maneuver": "Straight ahead",
+    "Share_of_MultiVehicle_KSI_Pct": 87.6
+   },
+   {
+    "Maneuver": "Left turn",
+    "Share_of_MultiVehicle_KSI_Pct": 19.4
+   },
+   {
+    "Maneuver": "Other / unknown",
+    "Share_of_MultiVehicle_KSI_Pct": 19.2
+   },
+   {
+    "Maneuver": "Parked",
+    "Share_of_MultiVehicle_KSI_Pct": 17.8
+   },
+   {
+    "Maneuver": "Slowing / stopped",
+    "Share_of_MultiVehicle_KSI_Pct": 10.0
+   },
+   {
+    "Maneuver": "Lane change / passing",
+    "Share_of_MultiVehicle_KSI_Pct": 5.9
+   },
+   {
+    "Maneuver": "Right turn",
+    "Share_of_MultiVehicle_KSI_Pct": 4.1
+   },
+   {
+    "Maneuver": "Backing",
+    "Share_of_MultiVehicle_KSI_Pct": 1.0
+   }
+  ],
+  "hourly": [
+   {
+    "Hour": 0,
+    "Total_Crashes_Index": 2473,
+    "VRU_Collisions": 69,
+    "Darkness_Fatality_Risk_Index": 2.12,
+    "KSI_Crashes_Per_Year": 65.5,
+    "Dark_Share_Pct": 88.7
+   },
+   {
+    "Hour": 1,
+    "Total_Crashes_Index": 2115,
+    "VRU_Collisions": 52,
+    "Darkness_Fatality_Risk_Index": 3.53,
+    "KSI_Crashes_Per_Year": 66.4,
+    "Dark_Share_Pct": 90.7
+   },
+   {
+    "Hour": 2,
+    "Total_Crashes_Index": 1798,
+    "VRU_Collisions": 40,
+    "Darkness_Fatality_Risk_Index": 3.78,
+    "KSI_Crashes_Per_Year": 57.9,
+    "Dark_Share_Pct": 92.0
+   },
+   {
+    "Hour": 3,
+    "Total_Crashes_Index": 1494,
+    "VRU_Collisions": 30,
+    "Darkness_Fatality_Risk_Index": 4.26,
+    "KSI_Crashes_Per_Year": 45.8,
+    "Dark_Share_Pct": 91.4
+   },
+   {
+    "Hour": 4,
+    "Total_Crashes_Index": 1307,
+    "VRU_Collisions": 28,
+    "Darkness_Fatality_Risk_Index": 3.67,
+    "KSI_Crashes_Per_Year": 39.8,
+    "Dark_Share_Pct": 88.1
+   },
+   {
+    "Hour": 5,
+    "Total_Crashes_Index": 1534,
+    "VRU_Collisions": 48,
+    "Darkness_Fatality_Risk_Index": 2.11,
+    "KSI_Crashes_Per_Year": 38.2,
+    "Dark_Share_Pct": 67.9
+   },
+   {
+    "Hour": 6,
+    "Total_Crashes_Index": 2354,
+    "VRU_Collisions": 90,
+    "Darkness_Fatality_Risk_Index": 0.95,
+    "KSI_Crashes_Per_Year": 49.6,
+    "Dark_Share_Pct": 33.2
+   },
+   {
+    "Hour": 7,
+    "Total_Crashes_Index": 4626,
+    "VRU_Collisions": 195,
+    "Darkness_Fatality_Risk_Index": 0.43,
+    "KSI_Crashes_Per_Year": 67.4,
+    "Dark_Share_Pct": 5.2
+   },
+   {
+    "Hour": 8,
+    "Total_Crashes_Index": 5814,
+    "VRU_Collisions": 249,
+    "Darkness_Fatality_Risk_Index": 0.46,
+    "KSI_Crashes_Per_Year": 81.8,
+    "Dark_Share_Pct": 2.2
+   },
+   {
+    "Hour": 9,
+    "Total_Crashes_Index": 4977,
+    "VRU_Collisions": 190,
+    "Darkness_Fatality_Risk_Index": 0.38,
+    "KSI_Crashes_Per_Year": 71.5,
+    "Dark_Share_Pct": 2.0
+   },
+   {
+    "Hour": 10,
+    "Total_Crashes_Index": 4989,
+    "VRU_Collisions": 183,
+    "Darkness_Fatality_Risk_Index": 0.45,
+    "KSI_Crashes_Per_Year": 69.4,
+    "Dark_Share_Pct": 2.2
+   },
+   {
+    "Hour": 11,
+    "Total_Crashes_Index": 5564,
+    "VRU_Collisions": 212,
+    "Darkness_Fatality_Risk_Index": 0.64,
+    "KSI_Crashes_Per_Year": 89.0,
+    "Dark_Share_Pct": 2.1
+   },
+   {
+    "Hour": 12,
+    "Total_Crashes_Index": 6389,
+    "VRU_Collisions": 246,
+    "Darkness_Fatality_Risk_Index": 0.79,
+    "KSI_Crashes_Per_Year": 92.6,
+    "Dark_Share_Pct": 1.6
+   },
+   {
+    "Hour": 13,
+    "Total_Crashes_Index": 6559,
+    "VRU_Collisions": 258,
+    "Darkness_Fatality_Risk_Index": 0.48,
+    "KSI_Crashes_Per_Year": 99.8,
+    "Dark_Share_Pct": 1.1
+   },
+   {
+    "Hour": 14,
+    "Total_Crashes_Index": 7272,
+    "VRU_Collisions": 314,
+    "Darkness_Fatality_Risk_Index": 0.57,
+    "KSI_Crashes_Per_Year": 115.0,
+    "Dark_Share_Pct": 1.7
+   },
+   {
+    "Hour": 15,
+    "Total_Crashes_Index": 8494,
+    "VRU_Collisions": 389,
+    "Darkness_Fatality_Risk_Index": 0.51,
+    "KSI_Crashes_Per_Year": 121.6,
+    "Dark_Share_Pct": 3.6
+   },
+   {
+    "Hour": 16,
+    "Total_Crashes_Index": 8376,
+    "VRU_Collisions": 396,
+    "Darkness_Fatality_Risk_Index": 0.36,
+    "KSI_Crashes_Per_Year": 123.0,
+    "Dark_Share_Pct": 14.0
+   },
+   {
+    "Hour": 17,
+    "Total_Crashes_Index": 8089,
+    "VRU_Collisions": 459,
+    "Darkness_Fatality_Risk_Index": 0.45,
+    "KSI_Crashes_Per_Year": 125.0,
+    "Dark_Share_Pct": 30.9
+   },
+   {
+    "Hour": 18,
+    "Total_Crashes_Index": 6638,
+    "VRU_Collisions": 387,
+    "Darkness_Fatality_Risk_Index": 0.55,
+    "KSI_Crashes_Per_Year": 119.8,
+    "Dark_Share_Pct": 46.1
+   },
+   {
+    "Hour": 19,
+    "Total_Crashes_Index": 4961,
+    "VRU_Collisions": 294,
+    "Darkness_Fatality_Risk_Index": 1.44,
+    "KSI_Crashes_Per_Year": 106.6,
+    "Dark_Share_Pct": 67.7
+   },
+   {
+    "Hour": 20,
+    "Total_Crashes_Index": 4062,
+    "VRU_Collisions": 236,
+    "Darkness_Fatality_Risk_Index": 1.51,
+    "KSI_Crashes_Per_Year": 94.9,
+    "Dark_Share_Pct": 87.4
+   },
+   {
+    "Hour": 21,
+    "Total_Crashes_Index": 3624,
+    "VRU_Collisions": 179,
+    "Darkness_Fatality_Risk_Index": 1.85,
+    "KSI_Crashes_Per_Year": 93.9,
+    "Dark_Share_Pct": 91.5
+   },
+   {
+    "Hour": 22,
+    "Total_Crashes_Index": 3313,
+    "VRU_Collisions": 141,
+    "Darkness_Fatality_Risk_Index": 1.89,
+    "KSI_Crashes_Per_Year": 86.9,
+    "Dark_Share_Pct": 92.0
+   },
+   {
+    "Hour": 23,
+    "Total_Crashes_Index": 2918,
+    "VRU_Collisions": 112,
+    "Darkness_Fatality_Risk_Index": 2.75,
+    "KSI_Crashes_Per_Year": 81.8,
+    "Dark_Share_Pct": 92.7
+   }
+  ],
+  "drivers": [
+   {
+    "Feature": "Motor vehicle units",
+    "Dataset": "Vehicles",
+    "Mean_Abs_SHAP": 0.3715730439614821,
+    "Relative_Risk": NaN
+   },
+   {
+    "Feature": "Intersection-related",
+    "Dataset": "Crashes",
+    "Mean_Abs_SHAP": 0.3356652866105095,
+    "Relative_Risk": 2.39
+   },
+   {
+    "Feature": "Hit-and-run",
+    "Dataset": "Crashes",
+    "Mean_Abs_SHAP": 0.3062935246359323,
+    "Relative_Risk": 0.63
+   },
+   {
+    "Feature": "Posted speed limit (mph)",
+    "Dataset": "Crashes",
+    "Mean_Abs_SHAP": 0.135873651073799,
+    "Relative_Risk": NaN
+   },
+   {
+    "Feature": "Darkness / dusk / dawn",
+    "Dataset": "Crashes",
+    "Mean_Abs_SHAP": 0.1296362185042835,
+    "Relative_Risk": 1.69
+   },
+   {
+    "Feature": "Pedestrian involved",
+    "Dataset": "People",
+    "Mean_Abs_SHAP": 0.1292053785320268,
+    "Relative_Risk": 12.48
+   },
+   {
+    "Feature": "Hour of day",
+    "Dataset": "Crashes",
+    "Mean_Abs_SHAP": 0.113634140825121,
+    "Relative_Risk": NaN
+   },
+   {
+    "Feature": "Unrestrained occupant",
+    "Dataset": "People",
+    "Mean_Abs_SHAP": 0.1101894267945404,
+    "Relative_Risk": 2.21
+   },
+   {
+    "Feature": "Heavy vehicle (SUV, pickup, truck, bus)",
+    "Dataset": "Vehicles",
+    "Mean_Abs_SHAP": 0.0755200216172272,
+    "Relative_Risk": 0.69
+   },
+   {
+    "Feature": "Left-turn maneuver",
+    "Dataset": "Vehicles",
+    "Mean_Abs_SHAP": 0.06554693805849,
+    "Relative_Risk": 1.77
+   },
+   {
+    "Feature": "Posted speed \u2265 35 mph",
+    "Dataset": "Crashes",
+    "Mean_Abs_SHAP": 0.0580583145148219,
+    "Relative_Risk": 1.61
+   },
+   {
+    "Feature": "No traffic control",
+    "Dataset": "Crashes",
+    "Mean_Abs_SHAP": 0.0554617401871448,
+    "Relative_Risk": 0.65
+   },
+   {
+    "Feature": "Cyclist involved",
+    "Dataset": "People",
+    "Mean_Abs_SHAP": 0.0532061039636802,
+    "Relative_Risk": 5.35
+   },
+   {
+    "Feature": "Wet / snow / ice surface",
+    "Dataset": "Crashes",
+    "Mean_Abs_SHAP": 0.0208742851617512,
+    "Relative_Risk": 1.06
+   },
+   {
+    "Feature": "Impaired driver / person",
+    "Dataset": "People",
+    "Mean_Abs_SHAP": 0.0154476707100071,
+    "Relative_Risk": 3.95
+   },
+   {
+    "Feature": "Signalized location",
+    "Dataset": "Crashes",
+    "Mean_Abs_SHAP": 0.0129670853008546,
+    "Relative_Risk": 1.49
+   }
+  ],
+  "fs": 0.06,
+  "years_h": 5,
+  "y0": 2018,
+  "y1": 2025
+ }
+}

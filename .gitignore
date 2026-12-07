@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
+Data Visualization Final Project/pipeline_work/
+Data Visualization Final Project/Tableau Data Engineering Code/Traffic_Crashes_-_Vehicles_20261108.csv
+Data Visualization Final Project/chicago_visionzero_final/data/gold_chicago_crashes_clean.csv
+Data Visualization Final Project/chicago_visionzero_final/data/_previous_*/

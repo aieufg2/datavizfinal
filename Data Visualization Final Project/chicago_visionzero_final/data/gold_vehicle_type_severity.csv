@@ -1,0 +1,9 @@
+Vehicle_Tier,Units,Units_In_KSI_Crashes,KSI_Crashes_Involved,Fatal_Crashes_Involved,KSI_per_1000_Units,Share_of_MV_Fatal_Crashes_Pct
+Motorcycle / moped,5283,883,857,72,167.14,7.3
+Passenger car,1087111,18747,12089,682,17.24,69.3
+Pickup truck,60434,964,928,69,15.95,7.0
+Van / minivan,77869,1232,1180,67,15.82,6.8
+SUV,254445,3795,3077,173,14.91,17.6
+Other / unknown,181141,2136,1953,110,11.79,11.2
+Bus,26813,302,297,23,11.26,2.3
+Commercial truck,55525,591,570,57,10.64,5.8

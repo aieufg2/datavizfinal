@@ -1,0 +1,5 @@
+# Only needed to regenerate the deck and script (deck_tools/)
+python-pptx>=1.0
+python-docx>=1.1
+lxml>=5.0
+pandas>=2.0

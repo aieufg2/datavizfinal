@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook original-version='18.1' source-build='2023.3.0 (20233.23.0911.1415)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest><SheetIdentifierTracking /><WindowsPersistSimpleIdentifiers /></document-format-change-manifest>
+  <preferences><preference name='ui.encoding.shelf.height' value='24' /><preference name='ui.shelf.height' value='26' /></preferences>
+  <datasources>
+    <datasource caption="Annual citywide trends" inline='true' name='federated.annual' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="gold_annual_citywide_trends" name='textscan.annual'>
+            <connection class='textscan' directory="../chicago_visionzero_final/data" filename="gold_annual_citywide_trends.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.annual' name="gold_annual_citywide_trends.csv" table="[gold_annual_citywide_trends#csv]" type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','><column datatype='integer' name="Year" ordinal='0' /><column datatype='integer' name="Total_Crashes" ordinal='1' /><column datatype='integer' name="Injury_Crashes" ordinal='2' /><column datatype='integer' name="Severe_Injury_Crashes" ordinal='3' /><column datatype='integer' name="Fatal_Injuries_CPD" ordinal='4' /><column datatype='integer' name="Cyclist_Crashes" ordinal='5' /><column datatype='integer' name="Pedestrian_Crashes" ordinal='6' /><column datatype='real' name="Darkness_Fatal_Share_Pct" ordinal='7' /><column datatype='integer' name="KSI_Persons" ordinal='8' /><column datatype='integer' name="KSI_Drivers" ordinal='9' /><column datatype='integer' name="KSI_Passengers" ordinal='10' /><column datatype='integer' name="KSI_Pedestrians" ordinal='11' /><column datatype='integer' name="KSI_Cyclists" ordinal='12' /></columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='integer' name="[Year]" role='dimension' type='ordinal' /><column datatype='integer' name="[Total_Crashes]" role='measure' type='quantitative' /><column datatype='integer' name="[Injury_Crashes]" role='measure' type='quantitative' /><column datatype='integer' name="[Severe_Injury_Crashes]" role='measure' type='quantitative' /><column datatype='integer' name="[Fatal_Injuries_CPD]" role='measure' type='quantitative' /><column datatype='integer' name="[Cyclist_Crashes]" role='measure' type='quantitative' /><column datatype='integer' name="[Pedestrian_Crashes]" role='measure' type='quantitative' /><column datatype='real' name="[Darkness_Fatal_Share_Pct]" role='measure' type='quantitative' /><column datatype='integer' name="[KSI_Persons]" role='measure' type='quantitative' /><column datatype='integer' name="[KSI_Drivers]" role='measure' type='quantitative' /><column datatype='integer' name="[KSI_Passengers]" role='measure' type='quantitative' /><column datatype='integer' name="[KSI_Pedestrians]" role='measure' type='quantitative' /><column datatype='integer' name="[KSI_Cyclists]" role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    </datasource>
+    <datasource caption="Corridor capital allocation" inline='true' name='federated.corr' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="gold_corridor_capital_allocation" name='textscan.corr'>
+            <connection class='textscan' directory="../chicago_visionzero_final/data" filename="gold_corridor_capital_allocation.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.corr' name="gold_corridor_capital_allocation.csv" table="[gold_corridor_capital_allocation#csv]" type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','><column datatype='string' name="Corridor_Name" ordinal='0' /><column datatype='string' name="Corridor_Type" ordinal='1' /><column datatype='integer' name="Annual_Crashes" ordinal='2' /><column datatype='integer' name="Severe_Injury_Crashes" ordinal='3' /><column datatype='integer' name="VRU_Crashes" ordinal='4' /><column datatype='real' name="Darkness_Severe_Pct" ordinal='5' /><column datatype='integer' name="Posted_Speed_MPH" ordinal='6' /><column datatype='string' name="Recommended_Intervention" ordinal='7' /><column datatype='real' name="Est_CapEx_Millions" ordinal='8' /><column datatype='integer' name="Projected_Annual_SII_Reduction" ordinal='9' /><column datatype='real' name="Benefit_Cost_Ratio" ordinal='10' /><column datatype='integer' name="SII_Target_Benchmark" ordinal='11' /><column datatype='integer' name="SLA_Critical_Threshold" ordinal='12' /><column datatype='real' name="Crash_Reduction_Factor" ordinal='13' /><column datatype='real' name="Fatal_Share_Pct" ordinal='14' /></columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name="[Corridor_Name]" role='dimension' type='nominal' /><column datatype='string' name="[Corridor_Type]" role='dimension' type='nominal' /><column datatype='integer' name="[Annual_Crashes]" role='measure' type='quantitative' /><column datatype='integer' name="[Severe_Injury_Crashes]" role='measure' type='quantitative' /><column datatype='integer' name="[VRU_Crashes]" role='measure' type='quantitative' /><column datatype='real' name="[Darkness_Severe_Pct]" role='measure' type='quantitative' /><column datatype='integer' name="[Posted_Speed_MPH]" role='measure' type='quantitative' /><column datatype='string' name="[Recommended_Intervention]" role='dimension' type='nominal' /><column datatype='real' name="[Est_CapEx_Millions]" role='measure' type='quantitative' /><column datatype='integer' name="[Projected_Annual_SII_Reduction]" role='measure' type='quantitative' /><column datatype='real' name="[Benefit_Cost_Ratio]" role='measure' type='quantitative' /><column datatype='integer' name="[SII_Target_Benchmark]" role='measure' type='quantitative' /><column datatype='integer' name="[SLA_Critical_Threshold]" role='measure' type='quantitative' /><column datatype='real' name="[Crash_Reduction_Factor]" role='measure' type='quantitative' /><column datatype='real' name="[Fatal_Share_Pct]" role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    </datasource>
+    <datasource caption="Hourly profile" inline='true' name='federated.hourly' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="gold_hourly_vru_lighting_profile" name='textscan.hourly'>
+            <connection class='textscan' directory="../chicago_visionzero_final/data" filename="gold_hourly_vru_lighting_profile.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.hourly' name="gold_hourly_vru_lighting_profile.csv" table="[gold_hourly_vru_lighting_profile#csv]" type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','><column datatype='integer' name="Hour" ordinal='0' /><column datatype='integer' name="Total_Crashes_Index" ordinal='1' /><column datatype='integer' name="VRU_Collisions" ordinal='2' /><column datatype='real' name="Darkness_Fatality_Risk_Index" ordinal='3' /><column datatype='real' name="KSI_Crashes_Per_Year" ordinal='4' /><column datatype='real' name="Dark_Share_Pct" ordinal='5' /></columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='integer' name="[Hour]" role='dimension' type='ordinal' /><column datatype='integer' name="[Total_Crashes_Index]" role='measure' type='quantitative' /><column datatype='integer' name="[VRU_Collisions]" role='measure' type='quantitative' /><column datatype='real' name="[Darkness_Fatality_Risk_Index]" role='measure' type='quantitative' /><column datatype='real' name="[KSI_Crashes_Per_Year]" role='measure' type='quantitative' /><column datatype='real' name="[Dark_Share_Pct]" role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    </datasource>
+    <datasource caption="Hotspot grid" inline='true' name='federated.grid' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="gold_hotspot_grid" name='textscan.grid'>
+            <connection class='textscan' directory="../chicago_visionzero_final/data" filename="gold_hotspot_grid.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.grid' name="gold_hotspot_grid.csv" table="[gold_hotspot_grid#csv]" type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','><column datatype='string' name="Cell_ID" ordinal='0' /><column datatype='real' name="Latitude" ordinal='1' /><column datatype='real' name="Longitude" ordinal='2' /><column datatype='integer' name="Year" ordinal='3' /><column datatype='string' name="Road_User_Class" ordinal='4' /><column datatype='string' name="Corridor_Name" ordinal='5' /><column datatype='integer' name="Crashes" ordinal='6' /><column datatype='integer' name="KSI_Crashes" ordinal='7' /><column datatype='integer' name="Fatal_Crashes" ordinal='8' /></columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name="[Cell_ID]" role='dimension' type='nominal' /><column datatype='real' name="[Latitude]" role='measure' type='quantitative' semantic-role='[Geographical].[Latitude]' /><column datatype='real' name="[Longitude]" role='measure' type='quantitative' semantic-role='[Geographical].[Longitude]' /><column datatype='integer' name="[Year]" role='dimension' type='ordinal' /><column datatype='string' name="[Road_User_Class]" role='dimension' type='nominal' /><column datatype='string' name="[Corridor_Name]" role='dimension' type='nominal' /><column datatype='integer' name="[Crashes]" role='measure' type='quantitative' /><column datatype='integer' name="[KSI_Crashes]" role='measure' type='quantitative' /><column datatype='integer' name="[Fatal_Crashes]" role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    </datasource>
+    <datasource caption="Road user KSI" inline='true' name='federated.users' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="gold_road_user_ksi" name='textscan.users'>
+            <connection class='textscan' directory="../chicago_visionzero_final/data" filename="gold_road_user_ksi.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.users' name="gold_road_user_ksi.csv" table="[gold_road_user_ksi#csv]" type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','><column datatype='string' name="Road_User" ordinal='0' /><column datatype='integer' name="Persons" ordinal='1' /><column datatype='integer' name="KSI_Persons" ordinal='2' /><column datatype='real' name="KSI_Rate_Pct" ordinal='3' /><column datatype='real' name="Share_of_KSI_Pct" ordinal='4' /></columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name="[Road_User]" role='dimension' type='nominal' /><column datatype='integer' name="[Persons]" role='measure' type='quantitative' /><column datatype='integer' name="[KSI_Persons]" role='measure' type='quantitative' /><column datatype='real' name="[KSI_Rate_Pct]" role='measure' type='quantitative' /><column datatype='real' name="[Share_of_KSI_Pct]" role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="KSI Trend">
+      <layout-options><title><formatted-text><run bold='true' fontsize='13'>KSI crashes per year, 2018–2025</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="Annual citywide trends" name='federated.annual' /></datasources>
+          <datasource-dependencies datasource='federated.annual'><column datatype='integer' name="[Severe_Injury_Crashes]" role='measure' type='quantitative' /><column datatype='integer' name="[Year]" role='dimension' type='ordinal' /><column-instance column="[Severe_Injury_Crashes]" derivation='Sum' name="[sum:Severe_Injury_Crashes:qk]" pivot='key' type='quantitative' /><column-instance column="[Year]" derivation='None' name="[none:Year:ok]" pivot='key' type='ordinal' /></datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Line' />
+            
+          </pane>
+        </panes>
+        <rows>[federated.annual].[sum:Severe_Injury_Crashes:qk]</rows>
+        <cols>[federated.annual].[none:Year:ok]</cols>
+      </table>
+      <simple-id uuid='{E9FF2055-5064-491F-BAF6-C8E36F32C564}' />
+    </worksheet>
+    <worksheet name="Road User Risk">
+      <layout-options><title><formatted-text><run bold='true' fontsize='13'>KSI rate per person involved (%)</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="Road user KSI" name='federated.users' /></datasources>
+          <datasource-dependencies datasource='federated.users'><column datatype='string' name="[Road_User]" role='dimension' type='nominal' /><column datatype='real' name="[KSI_Rate_Pct]" role='measure' type='quantitative' /><column-instance column="[Road_User]" derivation='None' name="[none:Road_User:nk]" pivot='key' type='nominal' /><column-instance column="[KSI_Rate_Pct]" derivation='Sum' name="[sum:KSI_Rate_Pct:qk]" pivot='key' type='quantitative' /></datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings><color column="[federated.users].[none:Road_User:nk]" /></encodings>
+          </pane>
+        </panes>
+        <rows>[federated.users].[none:Road_User:nk]</rows>
+        <cols>[federated.users].[sum:KSI_Rate_Pct:qk]</cols>
+      </table>
+      <simple-id uuid='{31DF3A01-7696-4175-BF7A-2E294DD00C40}' />
+    </worksheet>
+    <worksheet name="Corridor Severity">
+      <layout-options><title><formatted-text><run bold='true' fontsize='13'>Severe crashes per year by corridor (entire street name)</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="Corridor capital allocation" name='federated.corr' /></datasources>
+          <datasource-dependencies datasource='federated.corr'><column datatype='string' name="[Corridor_Name]" role='dimension' type='nominal' /><column datatype='integer' name="[Severe_Injury_Crashes]" role='measure' type='quantitative' /><column datatype='real' name="[Darkness_Severe_Pct]" role='measure' type='quantitative' /><column-instance column="[Corridor_Name]" derivation='None' name="[none:Corridor_Name:nk]" pivot='key' type='nominal' /><column-instance column="[Severe_Injury_Crashes]" derivation='Sum' name="[sum:Severe_Injury_Crashes:qk]" pivot='key' type='quantitative' /><column-instance column="[Darkness_Severe_Pct]" derivation='Sum' name="[sum:Darkness_Severe_Pct:qk]" pivot='key' type='quantitative' /></datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings><color column="[federated.corr].[sum:Darkness_Severe_Pct:qk]" /></encodings>
+          </pane>
+        </panes>
+        <rows>[federated.corr].[none:Corridor_Name:nk]</rows>
+        <cols>[federated.corr].[sum:Severe_Injury_Crashes:qk]</cols>
+      </table>
+      <simple-id uuid='{383AABA8-3B82-46C1-B924-3CEEF1A0E153}' />
+    </worksheet>
+    <worksheet name="Hourly KSI">
+      <layout-options><title><formatted-text><run bold='true' fontsize='13'>KSI crashes per year by hour (colour = share after dark)</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="Hourly profile" name='federated.hourly' /></datasources>
+          <datasource-dependencies datasource='federated.hourly'><column datatype='real' name="[KSI_Crashes_Per_Year]" role='measure' type='quantitative' /><column datatype='integer' name="[Hour]" role='dimension' type='ordinal' /><column datatype='real' name="[Dark_Share_Pct]" role='measure' type='quantitative' /><column-instance column="[KSI_Crashes_Per_Year]" derivation='Sum' name="[sum:KSI_Crashes_Per_Year:qk]" pivot='key' type='quantitative' /><column-instance column="[Hour]" derivation='None' name="[none:Hour:ok]" pivot='key' type='ordinal' /><column-instance column="[Dark_Share_Pct]" derivation='Sum' name="[sum:Dark_Share_Pct:qk]" pivot='key' type='quantitative' /></datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings><color column="[federated.hourly].[sum:Dark_Share_Pct:qk]" /></encodings>
+          </pane>
+        </panes>
+        <rows>[federated.hourly].[sum:KSI_Crashes_Per_Year:qk]</rows>
+        <cols>[federated.hourly].[none:Hour:ok]</cols>
+      </table>
+      <simple-id uuid='{D97776A2-75FB-4DD2-9A0C-5481E89348CE}' />
+    </worksheet>
+    <worksheet name="Hotspot Map">
+      <layout-options><title><formatted-text><run bold='true' fontsize='13'>KSI crashes by ¼-mile cell</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="Hotspot grid" name='federated.grid' /></datasources>
+          <datasource-dependencies datasource='federated.grid'><column datatype='real' name="[Latitude]" role='measure' type='quantitative' semantic-role='[Geographical].[Latitude]' /><column datatype='real' name="[Longitude]" role='measure' type='quantitative' semantic-role='[Geographical].[Longitude]' /><column datatype='string' name="[Cell_ID]" role='dimension' type='nominal' /><column datatype='integer' name="[KSI_Crashes]" role='measure' type='quantitative' /><column-instance column="[Latitude]" derivation='Avg' name="[avg:Latitude:qk]" pivot='key' type='quantitative' /><column-instance column="[Longitude]" derivation='Avg' name="[avg:Longitude:qk]" pivot='key' type='quantitative' /><column-instance column="[Cell_ID]" derivation='None' name="[none:Cell_ID:nk]" pivot='key' type='nominal' /><column-instance column="[KSI_Crashes]" derivation='Sum' name="[sum:KSI_Crashes:qk]" pivot='key' type='quantitative' /></datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Circle' />
+            <encodings><lod column="[federated.grid].[none:Cell_ID:nk]" /><size column="[federated.grid].[sum:KSI_Crashes:qk]" /><color column="[federated.grid].[sum:KSI_Crashes:qk]" /></encodings>
+          </pane>
+        </panes>
+        <rows>[federated.grid].[avg:Latitude:qk]</rows>
+        <cols>[federated.grid].[avg:Longitude:qk]</cols>
+      </table>
+      <simple-id uuid='{6A1AB7E8-AB57-4325-B061-747894C471F7}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='System A · Macro Monitor'>
+      <style />
+      <size maxheight='900' maxwidth='1440' minheight='900' minwidth='1440' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='9000' id='2' type-v2='text' w='100000' x='0' y='0'>
+            <formatted-text><run bold='true' fontsize='20'>Chicago Vision Zero · System A Macro Monitor</run><run fontsize='12'>   Gold layer 2018–2025 · Crashes + Vehicles + People</run></formatted-text>
+          </zone>
+          <zone h='45000' id='3' name="KSI Trend" w='33333' x='0' y='9000' /><zone h='45000' id='4' name="Road User Risk" w='33333' x='33333' y='9000' /><zone h='45000' id='5' name="Hourly KSI" w='33334' x='66666' y='9000' /><zone h='46000' id='6' name="Corridor Severity" w='50000' x='0' y='54000' /><zone h='46000' id='7' name="Hotspot Map" w='50000' x='50000' y='54000' />
+        </zone>
+      </zones>
+      <simple-id uuid='{A91CB283-3F99-4F7A-B114-264023ABE805}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'><window class='worksheet' name="KSI Trend"><simple-id uuid='{3F47188B-7297-4F0F-98F0-C9B2DEFE1C68}' /></window><window class='worksheet' name="Road User Risk"><simple-id uuid='{7CB115F6-AF43-4A88-9710-58290CD959E0}' /></window><window class='worksheet' name="Corridor Severity"><simple-id uuid='{788951F7-32C0-4923-9FF8-102A0997FB13}' /></window><window class='worksheet' name="Hourly KSI"><simple-id uuid='{D8D68F2F-A07E-45DC-A242-524E75837333}' /></window><window class='worksheet' name="Hotspot Map"><simple-id uuid='{D6C1469F-5C6C-498F-A96F-C79333589BE4}' /></window><window class='dashboard' maximized='true' name='System A · Macro Monitor'><viewpoints /><active id='-1' /><simple-id uuid='{52566E9C-AA43-4BD7-9EC3-4C4748189967}' /></window></windows>
+</workbook>

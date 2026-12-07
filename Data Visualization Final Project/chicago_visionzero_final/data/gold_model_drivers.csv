@@ -1,0 +1,17 @@
+Feature,Dataset,Mean_Abs_SHAP,Relative_Risk
+Motor vehicle units,Vehicles,0.37157304396148216,
+Intersection-related,Crashes,0.3356652866105095,2.39
+Hit-and-run,Crashes,0.30629352463593235,0.63
+Posted speed limit (mph),Crashes,0.13587365107379903,
+Darkness / dusk / dawn,Crashes,0.12963621850428353,1.69
+Pedestrian involved,People,0.12920537853202685,12.48
+Hour of day,Crashes,0.113634140825121,
+Unrestrained occupant,People,0.11018942679454048,2.21
+"Heavy vehicle (SUV, pickup, truck, bus)",Vehicles,0.07552002161722729,0.69
+Left-turn maneuver,Vehicles,0.06554693805849005,1.77
+Posted speed ≥ 35 mph,Crashes,0.05805831451482194,1.61
+No traffic control,Crashes,0.05546174018714483,0.65
+Cyclist involved,People,0.05320610396368027,5.35
+Wet / snow / ice surface,Crashes,0.020874285161751223,1.06
+Impaired driver / person,People,0.015447670710007163,3.95
+Signalized location,Crashes,0.012967085300854685,1.49

@@ -1,0 +1,18 @@
+{
+  "data_mode": "standin",
+  "pulled_utc": "2026-12-06T18:51:31.740521+00:00",
+  "window": [
+    "2018-01-01",
+    "2025-12-31"
+  ],
+  "years": 8,
+  "rows": {
+    "crashes": 120240,
+    "vehicles": 248777,
+    "people": 272830
+  },
+  "crashes_in_window": 120000,
+  "ksi_crashes": 3817,
+  "ksi_persons": 4470,
+  "fatal_crashes": 170
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "table": "crashes",
+    "step": "Deduplicate",
+    "rows_affected": 0,
+    "rule": "Repeated CRASH_RECORD_ID removed (amended reports)"
+  },
+  {
+    "table": "crashes",
+    "step": "Analysis window",
+    "rows_affected": 0,
+    "rule": "Outside 2018-01-01..2025-12-31 or unparseable date"
+  },
+  {
+    "table": "crashes",
+    "step": "Geocode audit",
+    "rows_affected": 7130,
+    "rule": "Missing, null-island (0,0) or out-of-city coordinates nulled and flagged"
+  },
+  {
+    "table": "crashes",
+    "step": "Posted speed",
+    "rows_affected": 30633,
+    "rule": "Snap within \u00b12 mph of a legal limit, else street mode, else 30 mph"
+  },
+  {
+    "table": "crashes",
+    "step": "Cause cleaning",
+    "rows_affected": 40,
+    "rule": "40 raw cause labels normalised (punctuation, parentheticals)"
+  },
+  {
+    "table": "crashes",
+    "step": "Corridor snapping",
+    "rows_affected": 164964,
+    "rule": "Crashes matched to the 12 priority arterials by STREET_NAME"
+  },
+  {
+    "table": "people",
+    "step": "Relational resolution",
+    "rows_affected": 0,
+    "rule": "Duplicate people or people without a crash in the window removed"
+  },
+  {
+    "table": "people",
+    "step": "Restraint taxonomy",
+    "rows_affected": 962316,
+    "rule": "Occupants with unknown restraint kept as an explicit category"
+  },
+  {
+    "table": "vehicles",
+    "step": "Relational resolution",
+    "rows_affected": 0,
+    "rule": "Duplicate units or units without a crash in the window removed"
+  },
+  {
+    "table": "crashes",
+    "step": "Cross-table severity",
+    "rows_affected": 6,
+    "rule": "KSI flag back-filled from the People table where crash-level counts were missing"
+  }
+]

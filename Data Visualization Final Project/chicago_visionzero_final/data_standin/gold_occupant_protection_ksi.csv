@@ -1,0 +1,6 @@
+Protection_Group,Persons,KSI_Persons,KSI_Rate_Pct
+Unprotected (ped / cyclist),7823,782,10.0
+Unrestrained,21248,2046,9.63
+Belted,142907,986,0.69
+"Occupant, restraint unknown",79652,525,0.66
+Belted + airbag deployed,21200,131,0.62
